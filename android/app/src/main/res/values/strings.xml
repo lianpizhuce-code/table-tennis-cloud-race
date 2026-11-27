@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">球台云赛</string>
+    <string name="cloud_connection_failed">未能连接球台云赛服务</string>
+</resources>
